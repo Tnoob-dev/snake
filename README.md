@@ -5,8 +5,10 @@ Just like the normal cat command, we can write, read, copy and do all the same t
 ## Differences
 
 ### To read one or multiple files:
-  - cat newfile.txt | cat *.txt
-  - snake rf newfile.txt | snake rf *.txt
+  - cat newfile.txt
+  - cat *.txt
+  - snake rf newfile.txt
+  - snake rf *.txt
 
 ### To create a file:
   - cat > newfile.txt
